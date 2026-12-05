@@ -23,10 +23,10 @@ a{color:inherit}
 strong{font-weight:500;color:var(--ink-strong)}
 
 /* nav */
-.nav{position:fixed;top:0;left:0;right:0;z-index:10;display:flex;justify-content:center;gap:clamp(.9rem,3vw,2.4rem);
-  padding:.85rem 1rem;background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:blur(6px);
-  font-size:.78rem;font-weight:500;letter-spacing:.22em;text-transform:uppercase;border-bottom:1px solid transparent;transition:border-color .3s}
-.nav.scrolled{border-bottom-color:var(--rule)}
+.nav{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;justify-content:center;gap:clamp(.9rem,3vw,2.4rem);
+  padding:.9rem 1rem;background:rgba(255,255,255,.97);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
+  font-size:.78rem;font-weight:500;letter-spacing:.22em;text-transform:uppercase;
+  border-bottom:1px solid var(--rule);box-shadow:0 2px 14px rgba(87,78,70,.06)}
 .nav a{text-decoration:none;color:var(--ink);white-space:nowrap}
 .nav a:hover,.nav a:focus-visible{color:var(--accent)}
 .nav-osa{color:var(--accent)!important}
@@ -108,8 +108,7 @@ strong{font-weight:500;color:var(--ink-strong)}
   -webkit-mask-image:linear-gradient(to var(--fade),#000 55%,transparent);mask-image:linear-gradient(to var(--fade),#000 55%,transparent)}
 .frame--left{left:0;background-image:url(img/bukett-a.webp);background-position:left top;--fade:right}
 .frame--right{right:0;background-image:url(img/bukett-b.webp);background-position:left top;transform:scaleX(-1);--fade:right}
-.nav,.hero,main,.verse,.footer{position:relative;z-index:1}
-.nav{position:fixed}
+.hero,main,.verse,.footer{position:relative;z-index:1}
 @media (max-width:900px){
   .frame{position:absolute;height:min(100svh,62rem);bottom:auto;width:27vw;
     -webkit-mask-image:linear-gradient(to right,#000 40%,transparent),linear-gradient(to bottom,#000 70%,transparent);
